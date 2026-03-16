@@ -1,0 +1,213 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Heart, Users, Calendar, Image as ImageIcon, Phone, Globe, HandHeart } from "lucide-react";
+import { motion } from "framer-motion";
+
+export default function RubyWomenInternational() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-rose-50 to-white text-gray-800">
+
+      {/* Header */}
+      <header className="text-center py-10 px-4">
+        <img src="/logo.png" alt="Ruby Women International Logo" className="mx-auto w-32 mb-4" />
+        <h1 className="text-4xl font-bold text-rose-800">Ruby Women International</h1>
+        <p className="text-lg mt-2 text-gray-600">Empowering Women to Discover Purpose, Strength and Voice</p>
+      </header>
+
+      {/* Hero */}
+      <section className="text-center py-16 px-6">
+        <motion.h2
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="text-3xl md:text-5xl font-bold text-rose-900"
+        >
+          Helping Women Rise
+        </motion.h2>
+        <p className="mt-6 max-w-2xl mx-auto text-gray-600">
+          Supporting women through teaching, advocacy, networking and spiritual guidance while helping those experiencing abuse find safety and support.
+        </p>
+
+        <div className="mt-8 flex justify-center gap-4 flex-wrap">
+          <Button className="text-lg px-6 py-5 rounded-2xl">Donate</Button>
+          <Button variant="outline" className="text-lg px-6 py-5 rounded-2xl">Become a Volunteer</Button>
+        </div>
+      </section>
+
+      {/* Impact Stats */}
+      <section className="py-16 bg-rose-50">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 text-center px-6">
+          <div>
+            <h3 className="text-4xl font-bold text-rose-800">100+</h3>
+            <p className="text-gray-600 mt-2">Women Supported</p>
+          </div>
+
+          <div>
+            <h3 className="text-4xl font-bold text-rose-800">20+</h3>
+            <p className="text-gray-600 mt-2">Community Events</p>
+          </div>
+
+          <div>
+            <h3 className="text-4xl font-bold text-rose-800">10+</h3>
+            <p className="text-gray-600 mt-2">Volunteers</p>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <img
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+          className="rounded-2xl shadow-lg"
+        />
+        <div>
+          <h3 className="text-3xl font-semibold text-rose-800">About Us</h3>
+          <p className="mt-4 text-gray-600">
+            Ruby Women International is a United Kingdom–based organisation dedicated to empowering women to discover their purpose and voice.
+          </p>
+          <p className="mt-4 text-gray-600">
+            We provide advocacy, mentorship, spiritual guidance and referrals for women experiencing abuse.
+          </p>
+        </div>
+      </section>
+
+      {/* Programs */}
+      <section className="py-16 bg-rose-50">
+        <h3 className="text-3xl font-semibold text-center text-rose-900 mb-12">What We Do</h3>
+
+        <div className="max-w-6xl mx-auto grid md:grid-cols-4 gap-6 px-6">
+          <Card className="rounded-2xl shadow-md">
+            <CardContent className="p-6 text-center">
+              <Users className="mx-auto mb-4 text-rose-700" />
+              <h4 className="font-semibold text-lg">Empowerment</h4>
+              <p className="text-sm text-gray-600 mt-2">Workshops helping women build confidence and purpose.</p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow-md">
+            <CardContent className="p-6 text-center">
+              <Heart className="mx-auto mb-4 text-rose-700" />
+              <h4 className="font-semibold text-lg">Advocacy</h4>
+              <p className="text-sm text-gray-600 mt-2">Connecting women to essential support services.</p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow-md">
+            <CardContent className="p-6 text-center">
+              <Calendar className="mx-auto mb-4 text-rose-700" />
+              <h4 className="font-semibold text-lg">Events</h4>
+              <p className="text-sm text-gray-600 mt-2">Workshops, conferences and outreach programs.</p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow-md">
+            <CardContent className="p-6 text-center">
+              <ImageIcon className="mx-auto mb-4 text-rose-700" />
+              <h4 className="font-semibold text-lg">Networking</h4>
+              <p className="text-sm text-gray-600 mt-2">Building strong community support networks.</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Events Calendar */}
+      <section className="py-16 max-w-6xl mx-auto px-6">
+        <h3 className="text-3xl font-semibold text-center text-rose-900 mb-10">Upcoming Events</h3>
+
+        <div className="grid md:grid-cols-2 gap-6">
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h4 className="font-semibold text-lg">Women Empowerment Workshop</h4>
+              <p className="text-gray-600 mt-2">Date: Coming Soon</p>
+              <p className="text-gray-600">Location: United Kingdom</p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h4 className="font-semibold text-lg">Community Support Gathering</h4>
+              <p className="text-gray-600 mt-2">Date: Coming Soon</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Gallery */}
+      <section className="py-16 bg-rose-50">
+        <h3 className="text-3xl font-semibold text-center text-rose-900 mb-10">Photo Gallery</h3>
+
+        <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+          <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d" className="rounded-2xl shadow" />
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" className="rounded-2xl shadow" />
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" className="rounded-2xl shadow" />
+        </div>
+      </section>
+
+      {/* Blog */}
+      <section className="py-16 max-w-6xl mx-auto px-6">
+        <h3 className="text-3xl font-semibold text-center text-rose-900 mb-10">Latest News</h3>
+
+        <div className="grid md:grid-cols-2 gap-6">
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h4 className="font-semibold text-lg">Launching Ruby Women International</h4>
+              <p className="text-gray-600 mt-2">Our mission is to empower women through support and community guidance.</p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h4 className="font-semibold text-lg">Helping Women Find Their Voice</h4>
+              <p className="text-gray-600 mt-2">Programs designed to restore confidence and independence.</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Donate */}
+      <section className="py-16 bg-rose-100 text-center px-6">
+        <h3 className="text-3xl font-semibold text-rose-900">Support Our Mission</h3>
+        <p className="mt-4 max-w-xl mx-auto text-gray-700">Your donation helps provide guidance, advocacy and emergency support for women experiencing abuse.</p>
+        <Button className="mt-6 text-lg px-8 py-5 rounded-2xl">Donate with PayPal</Button>
+      </section>
+
+      {/* Volunteer Form */}
+      <section className="py-16 max-w-3xl mx-auto px-6">
+        <h3 className="text-3xl font-semibold text-center text-rose-900 mb-8">Volunteer With Us</h3>
+
+        <form className="space-y-4">
+          <input placeholder="Full Name" className="w-full border p-3 rounded-lg" />
+          <input placeholder="Email" className="w-full border p-3 rounded-lg" />
+          <textarea placeholder="How would you like to help?" className="w-full border p-3 rounded-lg" />
+          <Button className="w-full">Submit</Button>
+        </form>
+      </section>
+
+      {/* Emergency Help */}
+      <section className="bg-rose-100 py-16 text-center px-6">
+        <h3 className="text-3xl font-semibold text-rose-900">Need Help?</h3>
+        <p className="mt-4 max-w-2xl mx-auto text-gray-700">If you are experiencing abuse or feel unsafe, please contact us immediately for guidance and referrals.</p>
+        <div className="mt-6 text-lg font-semibold">
+          <Phone className="inline mr-2" /> +44 7944 634295
+        </div>
+      </section>
+
+      {/* Contact + Map */}
+      <section className="py-16 text-center">
+        <h3 className="text-3xl font-semibold text-rose-900">Contact</h3>
+        <p className="mt-4">Email: rubywomen@aol.com</p>
+        <p>United Kingdom</p>
+
+        <div className="mt-8 flex justify-center">
+          <Globe className="mr-2" /> UK Based Organisation
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-rose-900 text-white text-center py-6">
+        © 2026 Ruby Women International
+      </footer>
+
+    </div>
+  );
+}
